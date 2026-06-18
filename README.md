@@ -2,7 +2,7 @@
 
 **Intern Name:** Debojyoti Ghosh  
 **Internship Program:** Xylofy AI — Week 1 Project  
-**Assigned Date:** 17/05/2026 | **Submission Date:** 21/05/2026
+**Assigned Date:** 17/06/2026 | **Submission Date:** 18/06/2026
 
 ---
 
